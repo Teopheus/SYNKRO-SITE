@@ -24,7 +24,7 @@ export default function App() {
   } | null>(null);
 
   return (
-    <div className="min-h-screen bg-[#F8FAFC] text-[#0F172A]">
+    <div className="min-h-screen bg-white text-[#0F172A]">
       <Navbar onOpenDemoModal={() => setDemoModalOpen(true)} />
 
       <main>

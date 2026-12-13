@@ -13,7 +13,10 @@ import {
   formatPtBrNumber,
   validateDemoRequest,
 } from '../utils/wmsLogic';
-import { COMMERCIAL_WHATSAPP_NUMBER } from './RoadmapFaqFooter';
+import {
+  COMMERCIAL_WHATSAPP_NUMBER,
+  buildCommercialWhatsAppUrl,
+} from './RoadmapFaqFooter';
 
 interface DemoModalProps {
   open: boolean;
@@ -54,9 +57,11 @@ export function DemoModal({ open, onClose }: DemoModalProps) {
     onClose();
   };
 
-  const whatsappDirectUrl = `https://wa.me/${COMMERCIAL_WHATSAPP_NUMBER}?text=${encodeURIComponent(
-    `Olá! Sou ${form.contactName} da ${form.companyName} (${form.operationType}, volume estimado: ${form.monthlyVolume}). Acabei de solicitar uma demonstração operacional do Synkro Manager.`
-  )}`;
+  const whatsappDirectUrl = COMMERCIAL_WHATSAPP_NUMBER
+    ? buildCommercialWhatsAppUrl(
+        `Olá! Sou ${form.contactName} da ${form.companyName} (${form.operationType}, volume estimado: ${form.monthlyVolume}). Acabei de solicitar uma demonstração operacional do Synkro Manager.`
+      )
+    : '#';
 
   return (
     <div

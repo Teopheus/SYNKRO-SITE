@@ -2,8 +2,10 @@ import { useState } from 'react';
 import { Navbar } from './components/Navbar';
 import { HeroConsole } from './components/HeroConsole';
 import { ProblemSolutionAndPillars } from './components/ProblemSolutionAndPillars';
+import { ComparisonTable } from './components/ComparisonTable';
 import { SyntheticReportSection } from './components/SyntheticReportSection';
 import { RoadmapFaqFooter } from './components/RoadmapFaqFooter';
+import { FloatingWhatsApp } from './components/FloatingWhatsApp';
 import { DemoModal, PdfPreviewModal, PolicyModal } from './components/DemoModal';
 import { MovementTotals, SyntheticMovementRow } from './utils/wmsLogic';
 
@@ -32,6 +34,8 @@ export default function App() {
 
         <ProblemSolutionAndPillars />
 
+        <ComparisonTable onOpenDemoModal={() => setDemoModalOpen(true)} />
+
         <SyntheticReportSection
           onOpenPdfPreview={(clientLabel, periodLabel, rows, totals) =>
             setPdfPreviewData({ clientLabel, periodLabel, rows, totals })
@@ -43,6 +47,8 @@ export default function App() {
           onOpenPolicyModal={() => setPolicyModalOpen(true)}
         />
       </main>
+
+      <FloatingWhatsApp />
 
       <DemoModal
         open={demoModalOpen}

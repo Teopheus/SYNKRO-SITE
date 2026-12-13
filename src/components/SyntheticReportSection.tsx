@@ -97,7 +97,7 @@ export function SyntheticReportSection({
   return (
     <section
       id="relatorios"
-      className="border-b border-slate-200/80 bg-[#FAFAFA] py-16 lg:py-24"
+      className="border-b border-slate-200/80 bg-white py-16 lg:py-24"
     >
       <div className="mx-auto max-w-[1640px] px-4 sm:px-6 lg:px-10 xl:px-12">
         <div className="grid grid-cols-1 items-end gap-8 lg:grid-cols-12">

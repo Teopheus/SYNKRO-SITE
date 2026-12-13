@@ -107,18 +107,30 @@ export function RoadmapFaqFooter({
   return (
     <>
       {/* Section 6: 48h Onboarding Roadmap */}
-      <section className="border-b border-slate-200/80 bg-white py-16 lg:py-24">
+      <section className="border-b border-slate-200/80 bg-[#FAFAFA] py-16 lg:py-24">
         <div className="mx-auto max-w-[1640px] px-4 sm:px-6 lg:px-10 xl:px-12">
-          <div className="max-w-3xl">
-            <p className="text-[13px] xl:text-[14px] font-semibold tracking-tight text-[#D97706]">
-              Roteiro de Implantação Ágil
-            </p>
-            <h2 className="mt-2.5 text-balance font-['Plus_Jakarta_Sans'] text-2xl font-bold tracking-tight text-[#0F172A] sm:text-3xl xl:text-4xl">
-              Operação rodando no galpão em menos de 48 horas
-            </h2>
-            <p className="mt-3.5 text-base leading-relaxed text-slate-600 sm:text-[17px]">
-              Sem projetos travados por seis meses de consultoria. O Synkro Manager foi estruturado para entrar em produção no ritmo real da sua doca.
-            </p>
+          <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
+            <div className="max-w-3xl">
+              <p className="text-[13px] xl:text-[14px] font-semibold tracking-tight text-[#D97706]">
+                Roteiro de Implantação Ágil
+              </p>
+              <h2 className="mt-2.5 text-balance font-['Plus_Jakarta_Sans'] text-2xl font-bold tracking-tight text-[#0F172A] sm:text-3xl xl:text-4xl">
+                Operação rodando no galpão em menos de 48 horas
+              </h2>
+              <p className="mt-3.5 text-base leading-relaxed text-slate-600 sm:text-[17px]">
+                Sem parar o armazém e sem treinamentos complexos. O Synkro Manager foi estruturado para entrar em produção no ritmo real da sua doca.
+              </p>
+            </div>
+
+            <div className="flex items-start gap-3 rounded-xl border border-emerald-500/30 bg-emerald-50/70 px-5 py-4 shadow-2xs lg:max-w-lg">
+              <ShieldCheck className="mt-0.5 h-5 w-5 shrink-0 text-[#10B981]" aria-hidden="true" />
+              <p className="text-xs leading-relaxed text-slate-700 sm:text-[13px]">
+                <strong className="font-semibold text-[#0F172A]">
+                  Virada sem paralisação:
+                </strong>{' '}
+                rodamos em paralelo ou em um cliente piloto nos primeiros 14 dias sem risco para sua expedição diária.
+              </p>
+            </div>
           </div>
 
           <div className="mt-10 grid grid-cols-1 gap-7 lg:grid-cols-3">
@@ -165,7 +177,7 @@ export function RoadmapFaqFooter({
       </section>
 
       {/* Section 7: Operational FAQ */}
-      <section className="border-b border-slate-200/80 bg-[#FAFAFA] py-16 lg:py-24">
+      <section className="border-b border-slate-200/80 bg-white py-16 lg:py-24">
         <div className="mx-auto max-w-[1640px] px-4 sm:px-6 lg:px-10 xl:px-12">
           <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-start">
             <div className="lg:col-span-5">

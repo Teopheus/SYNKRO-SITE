@@ -1,0 +1,6 @@
+{
+  "name": "Synkro Manager",
+  "description": "WMS Operacional para controle cirúrgico de estoque físico e livre, importação de XMLs, FIFO por lote e relatórios auditáveis de armazém.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

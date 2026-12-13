@@ -182,27 +182,27 @@ export function ProblemSolutionAndPillars() {
                   Fluxo de Entrada e Saída sem atrito
                 </h3>
                 <p className="mt-3 text-sm xl:text-[15px] leading-relaxed text-slate-600">
-                  Importação automática de XMLs de entrada e saída sem digitação manual. Pedidos faturados alimentam a esteira de pendências da doca com separação guiada por FIFO e bloqueio imediato do saldo reservado.
+                  Recepção automática de XMLs de entrada e notas de saída enviadas por e-mail pelo cliente, sem digitação manual. Os pedidos já chegam na esteira da doca para conferência e validação apenas no embarque físico real, com FIFO e bloqueio imediato do saldo.
                 </p>
 
                 <ul className="mt-6 space-y-2.5 border-t border-slate-200/70 pt-4 text-xs xl:text-[13px] text-slate-700">
-                  <li className="flex items-center justify-between gap-2">
-                    <span>Leitura de XML NF-e em lote</span>
-                    <span className="font-mono font-medium text-[#10B981]">Sem redigitação</span>
+                  <li className="flex items-start justify-between gap-3">
+                    <span>Recepção e imputação automática de XML por e-mail</span>
+                    <span className="font-mono font-medium text-[#10B981] shrink-0">Sem digitação</span>
                   </li>
-                  <li className="flex items-center justify-between gap-2">
-                    <span>Esteira de pendências para conferência</span>
-                    <span className="font-mono font-medium text-[#0F172A]">Fila por Doca</span>
+                  <li className="flex items-start justify-between gap-3">
+                    <span>Conferência e validação apenas no embarque físico real</span>
+                    <span className="font-mono font-medium text-[#0F172A] shrink-0">Esteira por Doca</span>
                   </li>
-                  <li className="flex items-center justify-between gap-2">
-                    <span>Regra FIFO automática por lote</span>
-                    <span className="font-mono font-medium text-[#D97706]">Alerta 30 dias</span>
+                  <li className="flex items-start justify-between gap-3">
+                    <span>Regra FIFO automática por lote e validade</span>
+                    <span className="font-mono font-medium text-[#D97706] shrink-0">Alerta 30 dias</span>
                   </li>
                 </ul>
               </div>
 
               <div className="mt-6 flex flex-wrap items-center justify-between gap-2 border-t border-slate-200/70 pt-4 font-mono text-xs tabular-nums">
-                <span className="text-slate-600">NF-e 048.219 · Lote LT-2609A</span>
+                <span className="text-slate-600">XML via e-mail · NF-e 048.219</span>
                 <span className="rounded-full border border-amber-500/30 bg-amber-50 px-3 py-0.5 font-medium text-amber-800">
                   Vencimento em 28 dias
                 </span>
@@ -314,21 +314,27 @@ export function ProblemSolutionAndPillars() {
                   Diferenciais Nativos para Transportadoras e 3PL
                 </h3>
                 <p className="mt-3 text-sm xl:text-[15px] leading-relaxed text-slate-600">
-                  Recursos que normalmente exigem sistemas paralelos já vêm nativos no Synkro Manager: controle de ativo de paletes PBR em poder de motoristas e clientes, emissão de notas fiscais avulsas e módulo dedicado de pneus para frotas.
+                  Recursos que normalmente exigem sistemas paralelos já vêm nativos no Synkro Manager: Portal do Depositante somente consulta para transparência total com clientes, controle de ativo de paletes PBR, emissão de NF-e avulsa e módulo de pneus.
                 </p>
 
                 <ul className="mt-6 space-y-2.5 border-t border-slate-200/70 pt-4 text-xs xl:text-[13px] text-slate-700">
-                  <li className="flex items-center justify-between gap-2">
+                  <li className="flex items-start justify-between gap-3">
+                    <span>
+                      Portal do Depositante com Acesso Consulta (transparência de estoque, entradas, saídas e avarias sem permissão de alteração)
+                    </span>
+                    <span className="font-mono font-medium text-[#10B981] shrink-0">100% Read-only</span>
+                  </li>
+                  <li className="flex items-start justify-between gap-3">
                     <span>Conta-corrente de Paletes PBR</span>
-                    <span className="font-mono font-medium text-[#0F172A]">Motorista &amp; Cliente</span>
+                    <span className="font-mono font-medium text-[#0F172A] shrink-0">Motorista &amp; Cliente</span>
                   </li>
-                  <li className="flex items-center justify-between gap-2">
+                  <li className="flex items-start justify-between gap-3">
                     <span>Emissão de NF-e avulsa / retorno</span>
-                    <span className="font-mono font-medium text-[#0F172A]">Integrado SEFAZ</span>
+                    <span className="font-mono font-medium text-[#0F172A] shrink-0">Integrado SEFAZ</span>
                   </li>
-                  <li className="flex items-center justify-between gap-2">
+                  <li className="flex items-start justify-between gap-3">
                     <span>Módulo de Pneus e recapagem</span>
-                    <span className="font-mono font-medium text-[#10B981]">Vida útil por eixo</span>
+                    <span className="font-mono font-medium text-[#10B981] shrink-0">Vida útil por eixo</span>
                   </li>
                 </ul>
               </div>
@@ -336,7 +342,7 @@ export function ProblemSolutionAndPillars() {
               <div className="mt-6 flex flex-wrap items-center justify-between gap-2 border-t border-slate-200/70 pt-4 font-mono text-xs tabular-nums">
                 <span className="flex items-center gap-1.5 text-slate-600">
                   <Layers className="h-3.5 w-3.5" aria-hidden="true" />
-                  Saldo PBR em rota: 142 un
+                  Portal Read-only · Paletes PBR: 142 un
                 </span>
                 <span className="rounded-full border border-emerald-500/30 bg-emerald-50 px-3 py-0.5 font-medium text-emerald-700">
                   Sem planilhas extras

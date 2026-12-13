@@ -86,6 +86,16 @@ const FAQ_ITEMS = [
     answer:
       'Qualquer caixa danificada no recebimento, na movimentação interna ou em retorno de entrega é registrada como ocorrência vinculada à NF-e e movida para saldo segregado, saindo na hora do Estoque Livre. Você pode documentar o descarte formal com auditoria ou registrar serviços de retrabalho e reembalagem com cálculo automático do custo operacional para repasse ao cliente.',
   },
+  {
+    question: 'Como funciona a entrada automática de notas de saída por e-mail?',
+    answer:
+      'Seu cliente ou depositante envia o XML da NF-e emitida diretamente por e-mail para o canal dedicado da operação. O Synkro Manager captura o arquivo automaticamente, processa os itens, lotes e pesos e já lança a nota como saída pendente na esteira da doca, bloqueando o Estoque Livre na hora. Sem digitação manual, o conferente do armazém só precisa fazer a conferência física e validar o embarque real.',
+  },
+  {
+    question: 'Meus clientes ou depositantes podem acompanhar a operação no sistema?',
+    answer:
+      'Sim. O operador logístico pode liberar logins exclusivos no Portal do Depositante com acesso 100% somente leitura (read-only). Seu cliente consulta em tempo real entradas, saídas, saldo Físico vs. Livre, lotes, cargas segregadas, laudos de ocorrências/avarias e relatórios sintéticos — com garantia total de segurança de que não pode criar, alterar ou apagar nenhum dado do sistema.',
+  },
 ];
 
 export function RoadmapFaqFooter({

@@ -152,7 +152,7 @@ export function HeroConsole({ onOpenDemoModal }: HeroConsoleProps) {
                   NF-e 19008 validada na Doca
                 </div>
                 <div className="font-mono text-[11px] font-medium text-[#10B981] tabular-nums whitespace-nowrap">
-                  +100 cx · Conferência concluída
+                  +100 cx · XML capturado por e-mail
                 </div>
               </div>
             </div>
@@ -242,7 +242,7 @@ export function HeroConsole({ onOpenDemoModal }: HeroConsoleProps) {
                       {pendingCount}
                     </div>
                     <div className="text-[10px] sm:text-[11px] text-[#D97706] truncate">
-                      {pendingCount > 0 ? 'Na doca' : 'Fila zerada'}
+                      {pendingCount > 0 ? 'Via XML e-mail' : 'Fila zerada'}
                     </div>
                   </div>
                   <div className="min-w-0 rounded-lg border border-slate-200/80 bg-[#FAFAFA] px-2 py-2 sm:px-3">
@@ -340,14 +340,23 @@ export function HeroConsole({ onOpenDemoModal }: HeroConsoleProps) {
                   </button>
                 </div>
 
-                {activeTab === 'queue' && pendingCount < 3 && (
-                  <button
-                    type="button"
-                    onClick={handleResetQueue}
-                    className="text-xs font-medium text-[#0F172A] hover:underline cursor-pointer"
-                  >
-                    Restaurar fila de exemplo
-                  </button>
+                {activeTab === 'queue' && (
+                  <div className="flex flex-wrap items-center gap-2.5">
+                    <span className="inline-flex items-center gap-1.5 rounded-full border border-slate-200/90 bg-white px-2.5 py-1 font-mono text-[11px] font-medium text-slate-600 whitespace-nowrap">
+                      <span className="h-1.5 w-1.5 rounded-full bg-[#D97706]" aria-hidden="true" />
+                      Inbound XML por e-mail
+                    </span>
+
+                    {pendingCount < 3 && (
+                      <button
+                        type="button"
+                        onClick={handleResetQueue}
+                        className="text-xs font-medium text-[#0F172A] hover:underline cursor-pointer"
+                      >
+                        Restaurar fila de exemplo
+                      </button>
+                    )}
+                  </div>
                 )}
               </div>
 
@@ -495,11 +504,11 @@ export function HeroConsole({ onOpenDemoModal }: HeroConsoleProps) {
 
               <div className="flex flex-wrap items-center justify-between gap-2 border-t border-slate-200/70 bg-[#FAFAFA] px-4 sm:px-5 py-2.5 text-xs text-slate-500">
                 <span>
-                  Clique em &ldquo;Conferir XML&rdquo; ou alterne entre as abas para simular o cálculo em tempo real.
+                  Fila alimentada automaticamente via XML recebido por e-mail — valide o embarque físico em &ldquo;Conferir XML&rdquo;.
                 </span>
                 <a
                   href="#relatorios"
-                  className="inline-flex items-center gap-1 font-semibold text-[#0F172A] hover:underline"
+                  className="inline-flex items-center gap-1 font-semibold text-[#0F172A] hover:underline whitespace-nowrap"
                 >
                   <FileSpreadsheet className="h-3.5 w-3.5" aria-hidden="true" />
                   Abrir Relatório Sintético
@@ -536,7 +545,7 @@ export function HeroConsole({ onOpenDemoModal }: HeroConsoleProps) {
                     NF-e 19008 validada na Doca
                   </div>
                   <div className="font-mono text-[11px] font-medium text-[#10B981] tabular-nums">
-                    +100 cx · Conferência concluída
+                    +100 cx · XML capturado por e-mail
                   </div>
                 </div>
               </div>
